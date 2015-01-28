@@ -5,7 +5,7 @@ Paper:    Dynamics of News Events and Social Media Reaction. (http://disi.unitn.
 **Download the "test" part of the dataset and have a look.** 
 (since the **"train"** part of the dataset is so large, handle it after meeting)
 
-2. **Meeting**:  
+2. **Meeting (周五前确定时间)**:  
 Meeting暂定为星期天(Jan. 31) 晚上，内容：讨论分工，写proposal, 交流一下对project，paper的意见.
 
 3. **Tools for implementation**:  
