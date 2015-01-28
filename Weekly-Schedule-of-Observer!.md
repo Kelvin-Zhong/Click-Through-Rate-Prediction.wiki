@@ -1,0 +1,15 @@
+### Week 4  Jan. 27
+1. **Check and get familiar with the project and paper**:   
+Project:  Predict whether a mobile ad will be clicked.   (https://www.kaggle.com/c/avazu-ctr-prediction)    
+Paper:    Dynamics of News Events and Social Media Reaction. (http://disi.unitn.it/~themis/publications/kdd14.pdf)
+
+2. **Meeting**:  
+Meeting暂定为星期天(Jan. 31) 晚上，内容：讨论分工，写proposal, 交流一下对project，paper的意见.
+
+3. **Tools for implementation**:  
+If nothing unexpected, we shall use **Python** as our primary programming language.
+If you don't know Python, just spend 10 mins to check the "Python 101" part in this webpage   (https://course.ie.cuhk.edu.hk/~engg4030/tutorial/tutorial3/)   
+Also, **iPython** and **iPython Notebook** are improved versions of Python, which are more convenient for development.
+
+Comment:   
+Kelvin: Dataset有超过1千万条数据, 因此处理大数据可能会遇到些困难.
