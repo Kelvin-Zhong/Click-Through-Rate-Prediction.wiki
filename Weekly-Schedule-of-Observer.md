@@ -1,3 +1,19 @@
+### Week 4  Feb. 1 Meeting  
+1. **Proposal and Presentation**  
+Check out how is the proposal and presentation schedule and like (time duration, summary format. ect.)  
+2. **Paper**  
+Since there are much content in the paper and the presentation and summary cannot be so long, we just select a few of part of the paper works to present and write in the summary. 
+Week 5: look through the paper, and then have a meeting together to assign related work and some other part to different teammates.  
+Week 6: all teammates work on the paper presentation, writing the summary.  
+3. **Project**
+After finishing paper, do project.  
+Idea:  
+(1) first do dimension reduction by filtering out some useless features using frequent pattern mining.
+(2) Using some other classification algorithm based on the filtered features.
+
+
+
+
 ### Week 4  Jan. 27
 1. **Check and get familiar with the project and paper**:
 Project:  Predict whether a mobile ad will be clicked.   (https://www.kaggle.com/c/avazu-ctr-prediction)    
