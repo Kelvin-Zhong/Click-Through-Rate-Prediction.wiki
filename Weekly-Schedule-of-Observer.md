@@ -1,3 +1,12 @@
+
+### Week 7 Feb. 22 Meeting
+1. Getting hand on the dataset
+
+2. Preprocessing of the data
+
+3.
+
+
 ### Week 4  Feb. 1 Meeting  
 1. **Proposal and Presentation**  
 Check out how is the proposal and presentation schedule and like (time duration, summary format. ect.)  
