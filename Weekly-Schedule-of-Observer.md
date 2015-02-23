@@ -1,10 +1,10 @@
 
-### Week 7 Feb. 22 Meeting
-1. Getting hand on the dataset
+### Week 7 Feb. 22   Meeting
+1. Getting hand on the dataset  
 
-2. Preprocessing of the data
+2. Preprocessing of the data  
 
-3.
+3. Appling algorithm to the data  
 
 
 ### Week 4  Feb. 1 Meeting  
