@@ -1,5 +1,6 @@
 
 ###train_7days.txt and test_7th.txt  
+
 targets are  
 No. attribute description: index  
 1. id: 0  
