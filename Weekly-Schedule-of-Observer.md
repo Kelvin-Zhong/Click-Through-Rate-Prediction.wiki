@@ -4,6 +4,9 @@
 
 2. Preprocessing of the data  
 
+    A.  Use the first 6 days as training data set, and the 7th data as testing dataset.  
+    B.  Keep the following 6 attributes:click,banner_pos,site_category,app_category,device_ip,device_model,device_type  
+
 3. Appling algorithm to the data  
 
 
