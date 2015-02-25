@@ -1,0 +1,1 @@
+1. Hour range, ten days: 14103023 14102100  
